@@ -1,4 +1,4 @@
-**[[Aras Innovator Method Plugin]]**
+**[[Home]]**
 * [[1. Overview]]
 * [[2. Plugin Installation]]
 * [[3. Operations of Aras Innovator Method Plugin for Visual Studio]]
