@@ -23,4 +23,4 @@ This command gives possibility to create partial or external code item as to any
 | OK | OK button. Create Code Item |
 | Cancel | Cancel button. Close dialog |
 
-**Table 1: Create Code Item Dialog**
+**Table 1: Description of Create Code Item Dialog**
