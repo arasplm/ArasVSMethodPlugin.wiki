@@ -2,7 +2,7 @@ Created project has next structure:
 
 ![Project structure.](https://user-images.githubusercontent.com/46714659/55405389-9830c600-5562-11e9-837e-1381344345fa.png)
 
-**Figure 4. Project structure.**
+**Figure 1. Project structure.**
 
 | Item name   | Item Description |
 | ------------- | ------------- |
