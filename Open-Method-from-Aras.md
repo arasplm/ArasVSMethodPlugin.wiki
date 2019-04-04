@@ -2,11 +2,11 @@ This command gives possibility open method from Aras Innovator and work with it 
 
 ![Open method from Aras Innovator button in ribbon](https://user-images.githubusercontent.com/46714659/55407095-16429c00-5566-11e9-97b8-6a5da42ef84b.png)
 
-**Figure 12. Open method from Aras Innovator button in ribbon**
+**Figure 1. Open method from Aras Innovator button in ribbon**
 
 ![Open method Aras Innovator dialog](https://user-images.githubusercontent.com/46714659/55407097-16db3280-5566-11e9-863e-57cf9c42ae48.png)
 
-**Figure 13. Open method Aras Innovator dialog**
+**Figure 2. Open method Aras Innovator dialog**
 
 | Number | Description |
 | ------------- | ------------- |
@@ -28,10 +28,10 @@ This command gives possibility open method from Aras Innovator and work with it 
 | 16 | Cancel button. Close dialog |
 | 17 | Ok button. Create method tree in Visual Studio using method information. |
 
-**Table 3: Description of Open method From Aras Innovator dialog**
+**Table 1: Description of Open method From Aras Innovator dialog**
 
 If click button for select method from Aras Innovator then Search dialog will be shown. 
 
 ![Search dialog from Open method from Aras Innovator command](https://user-images.githubusercontent.com/46714659/55407096-16429c00-5566-11e9-95eb-91d47a210a37.png)
 
-**Figure 14. Search dialog from Open method from Aras Innovator command**
+**Figure 3. Search dialog from Open method from Aras Innovator command**
