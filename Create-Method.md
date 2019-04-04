@@ -2,11 +2,11 @@ For creating new method, you should click on project then select Aras Innovator 
 
 ![Create new method button in ribbon](https://user-images.githubusercontent.com/46714659/55406086-1772c980-5564-11e9-8494-6664f3573394.png)
 
-**Figure 8. Create new method button in ribbon**
+**Figure 1. Create new method button in ribbon**
 
 ![Create new method dialog](https://user-images.githubusercontent.com/46714659/55406089-180b6000-5564-11e9-84a3-c69002ffc201.png)
 
-**Figure 9. Create new method dialog**
+**Figure 2. Create new method dialog**
 
 | Number   | Description  |
 | ------------- | ------------- |
@@ -25,10 +25,10 @@ For creating new method, you should click on project then select Aras Innovator 
 | 13 | Cancel button. This button closes this dialog |
 | 14 | Ok button. Close dialog and create method in Visual Studio |
 
-**Table 2: Description of Create new method dialog**
+**Table 1: Description of Create new method dialog**
 
 After click to Execution allowed button Search dialog will be displayed
 
 ![Search dialog](https://user-images.githubusercontent.com/46714659/55406087-1772c980-5564-11e9-9428-e6401aac65cb.png)
 
-**Figure 10. Search dialog**
+**Figure 3. Search dialog**
