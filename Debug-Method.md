@@ -25,3 +25,7 @@ This command gives possibility to debug a Aras Innovator method on the Visual St
 | Cancel | Cancel button. Close dialog |
 
 **Table 1: Description of Debug method dialog**
+
+To execute pause for debugging use following functions:
+* Breakpoint
+* System.Diagnostics.Debugger.Break()
