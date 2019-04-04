@@ -1,12 +1,14 @@
 This command gives possibility to open method from local AML package and work with it in Visual Studio. For open method from local package you should right click to project and select Aras Innovator  -> Open method from AML package. Also, you can click button on Aras Innovator Ribbon 
 
-![](https://user-images.githubusercontent.com/46714659/55408443-ab469480-5568-11e9-91f0-72af28958f28.png)
+![Open method from AML package in ribbon](https://user-images.githubusercontent.com/46714659/55408443-ab469480-5568-11e9-91f0-72af28958f28.png)
+
+Figure 1. Open method from AML package in ribbon
 
 Next dialog will be shown. 
 
 ![Open method from AML package dialog](https://user-images.githubusercontent.com/46714659/55408445-abdf2b00-5568-11e9-9b09-9ca40dcc2d5b.png)
 
-**Figure 15. Open method from AML package dialog**
+**Figure 2. Open method from AML package dialog**
 
 | Number | Description |
 | ------------- | ------------- |
@@ -25,7 +27,7 @@ Next dialog will be shown.
 | 13 | Ok button. Create method tree in Visual Studio using method information. |
 | 14 | Cancel button. Close dialog |
 
-**Table 4: Description of Open method from AML package dialog**
+**Table 1: Description of Open method from AML package dialog**
 
 Also, you can click button on Aras Innovator Ribbon 
 
@@ -33,7 +35,7 @@ If click button for select method from AML package then Select method from AML p
 
 ![Search dialog from Open method from Aras Innovator command](https://user-images.githubusercontent.com/46714659/55408444-ab469480-5568-11e9-93b4-019b692469dd.png)
 
-**Figure 16. Search dialog from Open method from Aras Innovator command**
+**Figure 3. Search dialog from Open method from Aras Innovator command**
 
 | Number | Description |
 | ------------- | ------------- |
@@ -44,4 +46,4 @@ If click button for select method from AML package then Select method from AML p
 | 5 | Cancel button. Close dialog |
 | 6 | Language of selected method |
 
-**Table 5: Description of Search dialog**
+**Table 2: Description of Search dialog**
