@@ -10,4 +10,4 @@ Code formatting works with the next commands:
 
 **Figure 1. Formating state**
 
-By default, the ‘Use Visual Studio formatting' state for any##  command is disabled. 
+By default, the ‘Use Visual Studio formatting' state for any command is disabled. 
