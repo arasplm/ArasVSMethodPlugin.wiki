@@ -2,11 +2,11 @@ This command gives possibility to save method from Visual Studio to Aras Innovat
 
 ![Save method to Aras Innovator button in ribbon](https://user-images.githubusercontent.com/46714659/55408071-f7450980-5567-11e9-8ce0-2a32a2ad96b0.png)
 
-**Figure 17. Save method to Aras Innovator button in ribbon**
+**Figure 1. Save method to Aras Innovator button in ribbon**
 
 ![Save method to Aras Innovator Dialog](https://user-images.githubusercontent.com/46714659/55408072-f7450980-5567-11e9-839a-22bc921a7657.png)
 
-**Figure 18. Save method to Aras Innovator Dialog**
+**Figure 2. Save method to Aras Innovator Dialog**
 
 | Number  | Description |
 | ------------- | ------------- |
@@ -27,4 +27,4 @@ This command gives possibility to save method from Visual Studio to Aras Innovat
 | 15 | Ok button. Save method to Aras Innovator |
 | 16 | Cancel button. Close dialog |
 
-**Table 6: Description of Save method to Aras Innovator Dialog**
+**Table 1: Description of Save method to Aras Innovator Dialog**
