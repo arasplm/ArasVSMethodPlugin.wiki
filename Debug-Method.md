@@ -10,10 +10,17 @@ This command gives possibility to debug a Aras Innovator method on the Visual St
 
 | Name | Description |
 | ------------- | ------------- |
-|  |  |
-|  |  |
-
-
+| Server URL | Server URL of current connection |
+| Database | Database name of current connection |
+| User | User login of current connection |
+| Edit Connection Info | Button for changing current connection |
+| Method Type | Method type of selected method. Only “Server” type is supported |
+| Template Name | Template name of selected method. |
+| Language | Language of selected method |
+| Event Data | Event data of selected method |
+| Method Preview | Selected method code preview |
+| Method Context | Method context (Item) in debug mode |
+| Method Name | Name of selected method |
 | OK | OK button. Start to debug selected method |
 | Cancel | Cancel button. Close dialog |
 
