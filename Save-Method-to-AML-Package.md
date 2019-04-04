@@ -2,11 +2,11 @@ This command gives possibility to save method from Visual Studio to local AML pa
 
 ![Save method to AML package button in ribbon](https://user-images.githubusercontent.com/46714659/55407786-51919a80-5567-11e9-93bc-0944f9e63102.png)
 
-**Figure 19. Save method to AML package button in ribbon**
+**Figure 1. Save method to AML package button in ribbon**
 
 ![Save method to AML package dialog](https://user-images.githubusercontent.com/46714659/55407787-51919a80-5567-11e9-9042-83fa7321b01f.png)
 
-**Figure 20. Save method to AML package dialog**
+**Figure 2. Save method to AML package dialog**
 
 | Number | Description |
 | ------------- | ------------- |
@@ -25,4 +25,4 @@ This command gives possibility to save method from Visual Studio to local AML pa
 | 13 | Ok button. Save method to Aras Innovator |
 | 14 | Cancel button. Close dialog |
 
-**Table 7: Description of Save method to AML package dialog**
+**Table 1: Description of Save method to AML package dialog**
