@@ -22,4 +22,4 @@
   * [[Details About projectConfig.xml]]
   * [[Code Item segregation]]
   * [[Code formating]]
-  * [[Visual Studio Themes]]
+  * [[Visual Studio Color Theme]]
