@@ -20,7 +20,7 @@ Also, you can click button on Aras Innovator Ribbon
 | Template Name | Combo box for choosing template. Templates loading from method-config.xml file and filtered by selected language. |
 | Language  | Language which will be used for creating method. Now only CSharp is available |
 | Event data | Display code of selected template and “Event data” changes applied to template code |
-| Code Template Name | Code template of created method. Provide ability to select a 'Method' package file |
+| Code Template Name | Code template of created method. Provide ability to select a 'Method' package file. More information can be found in [[Code Template]] page |
 | Comment | Comment  of created method |
 | Template Preview | Template Preview of created method |
 | Execution allowed to | Selected Identity which will be able to execute this method in Aras Innovator side |
