@@ -23,3 +23,4 @@
   * [[Code Item segregation]]
   * [[Code formating]]
   * [[Visual Studio Color Theme]]
+  * [[Code Template]]
