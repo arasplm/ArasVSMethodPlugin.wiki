@@ -1,0 +1,1 @@
+For now the ArasVSMethodPlugin provide abilities to apply Visual studio themes automatically.
