@@ -6,4 +6,4 @@ Method config file is the file that contains method templates the same as in Ara
 | ------------- | ------------- |
 | ReferencedAssemblies | Assemblies that uses in Aras Innovator methods |
 | Support | List of support dialects |
-| Template | Contains default _[TemplateCode]_ for a method with _name _ attribute |
+| Template | Contains default _[TemplateCode]_ for a method with _name_ attribute |
