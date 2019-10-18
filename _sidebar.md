@@ -18,7 +18,6 @@
   * [[Connection Info]]
 * [[Advanced Details]]
   * [[Details about method-config.xml]]
-  * [[Details about Default Code Templates]]
   * [[Details About projectConfig.xml]]
   * [[Code Item segregation]]
   * [[Code formating]]
