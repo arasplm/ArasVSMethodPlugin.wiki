@@ -1,6 +1,7 @@
 Created project has next structure: 
 
-![Project structure](https://user-images.githubusercontent.com/46714659/55628751-310d4e80-57ba-11e9-9952-d602c42d63fe.png)
+![Project structure](https://user-images.githubusercontent.com/46714659/67089717-03fe1780-f1b1-11e9-9370-47847a852cb3.png)
+
 
 
 **Figure 1. Project structure**
@@ -11,7 +12,6 @@ Created project has next structure:
 | Attributes | Folder to store ArasVSMethod plugin attributes |
 | ExternalPathAttribute.cs | This file used for segregating external method code to difference files |
 | PartialPathAttribute.cs | This file used for segregating method code to difference files |
-| DefaultCodeTemplates | This folder contains xml files with default code which will be inserted into created method code for selected template and event data. |
 | Rulesets | This folder contains Aras code analysis rule set |
 | ServerMethods | This folder will contain all created/opened method files |
 | GlobalSuppressions | Uses for suppressing code analysis rules |
