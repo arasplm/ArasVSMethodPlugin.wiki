@@ -14,7 +14,7 @@ Features
 
 [Change log](https://raw.githubusercontent.com/arasplm/ArasVSMethodPlugin/master//CHANGELOG.md)
 
-![](https://user-images.githubusercontent.com/46714659/55408941-b221d700-5569-11e9-80b6-74a883a0aefa.png)
+![](https://user-images.githubusercontent.com/46714659/67077764-9219d400-f198-11e9-9a2d-a5dd9643b295.png)
 
 ![](https://user-images.githubusercontent.com/46714659/55408943-b2ba6d80-5569-11e9-89f2-5b78df63d63f.png)
 
