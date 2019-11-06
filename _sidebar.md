@@ -16,6 +16,7 @@
   * [[Debug Method]]
   * [[Update Project Configuration]]
   * [[Connection Info]]
+  * [[Import 'Open in Visual Studio' Action]]
 * [[Advanced Details]]
   * [[Details about method-config.xml]]
   * [[Details About projectConfig.xml]]
