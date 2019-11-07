@@ -13,6 +13,7 @@ Features
 * Partial class generation 
 * External class generation 
 * Debug server method 
+* "Open in Visual Studio" action inside Aras Innovator
 
 [Change log](https://raw.githubusercontent.com/arasplm/ArasVSMethodPlugin/master//CHANGELOG.md)
 
