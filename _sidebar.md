@@ -4,6 +4,7 @@
 * [[Operations of Aras Innovator Method Plugin for Visual Studio]]
   * [[Creating new project]]
   * [[Aras Method Project Description]]
+  * [[Open in Visual Studio action]]
 * [[Commands]]
   * [[Create method]]
   * [[Create Code Item]]
