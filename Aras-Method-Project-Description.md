@@ -10,8 +10,8 @@ Created project has next structure:
 | ------------- | ------------- |
 | ArasLibs | This folder contains all dll for current service pack which needed for creating methods |
 | Attributes | Folder to store ArasVSMethod plugin attributes |
-| ExternalPathAttribute.cs | This file used for segregating external method code to difference files |
-| PartialPathAttribute.cs | This file used for segregating method code to difference files |
+| ExternalPathAttribute.cs | This file used for segregating external method code to different files |
+| PartialPathAttribute.cs | This file used for segregating method code to different files |
 | Rulesets | This folder contains Aras code analysis rule set |
 | ServerMethods | This folder will contain all created/opened method files |
 | GlobalSuppressions | Uses for suppressing code analysis rules |
